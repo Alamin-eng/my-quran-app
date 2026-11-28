@@ -81,7 +81,7 @@ const styles = StyleSheet.create({
   headerSubtitle: {
     fontSize: 11,
     fontWeight: "800",
-    color: "#2e7d32",
+    color: "#2c8030",
     letterSpacing: 2,
   },
   headerTitle: {
