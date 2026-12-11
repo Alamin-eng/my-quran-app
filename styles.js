@@ -94,7 +94,7 @@ const styles = StyleSheet.create({
   bismillahText: {
     fontSize: 34,
     textAlign: "center",
-    color: "#0074a2",
+    color: "#028e64",
     marginVertical: 25,
     lineHeight: 52,
   },
